@@ -7,3 +7,6 @@ In the audit context, it is difficult for auditors to understand data of this na
 
 ## Objective
 This is an experiment to explore techniques to facilitate the exploratory analysis of high dimensional volume data with a mix of categorical and numerical variables by auditors who are often not data subject matter experts.
+
+## Data Source
+The experiment will use the Credit Approval Data Set from [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Credit+Approval) donated by quinlan '@' cs.su.oz.au from a confidential source.
